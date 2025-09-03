@@ -1,0 +1,5 @@
+print('Escolha dois numeros!')
+numero1=input('Primeiro número')
+numero2=input('segundo número')
+soma=int(numero1)+int(numero2)
+print('A soma é',soma)
